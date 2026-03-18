@@ -2,20 +2,142 @@
 <html>
 <head>
   <title>RAHDRIPs</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0a0a0a;
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* 📂 القائمة الجانبية */
+    .sidebar {
+      width: 250px;
+      background: #111;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .sidebar p {
+      color: #aaa;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+
+    /* 🛍️ المنتجات */
+    .main {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .header h1 {
+      font-size: 30px;
+    }
+
+    .products {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 15px;
+      width: 200px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 10px;
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+  </style>
 </head>
 
-<body style="background:black; color:white; text-align:center; font-family:Arial;">
+<body>
 
-  <h1>🔥 RAHDRIPs 🔥</h1>
-  <p>Clothing • Fragrance • Gifts</p>
+<div class="container">
 
-  <h2>Own Your Drip</h2>
+  <!-- 📂 القائمة -->
+  <div class="sidebar">
+    <h2>Shop All Products</h2>
+    <p>All Products</p>
+    <p>Hoodies</p>
+    <p>Shirts</p>
+    <p>Jackets</p>
+    <p>Shoes</p>
+    <p>Accessories</p>
 
-  <a href="https://wa.me/15190000000">
-    <button style="padding:10px 20px; background:red; color:white; border:none;">
-      Order on WhatsApp
-    </button>
-  </a>
+    <h2>Brands</h2>
+    <p>Sp5der</p>
+    <p>Hellstar</p>
+    <p>Chrome Hearts</p>
+    <p>Essentials</p>
+  </div>
+
+  <!-- 🛍️ المحتوى -->
+  <div class="main">
+
+    <div class="header">
+      <h1>🔥 RAHDRIPs 🔥</h1>
+      <p>Own Your Drip</p>
+    </div>
+
+    <div class="products">
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Black Hoodie</h3>
+        <p>$49</p>
+        <button class="btn">Buy</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Red Hoodie</h3>
+        <p>$55</p>
+        <button class="btn">Buy</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Perfume</h3>
+        <p>$60</p>
+        <button class="btn">Buy</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
 
 </body>
 </html>
